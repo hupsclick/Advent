@@ -1,5 +1,5 @@
 "use strict";
-const CACHE = "santahupsi-v4";
+const CACHE = "santahupsi-v5";
 const FILES = [
   "./",
   "./index.html",

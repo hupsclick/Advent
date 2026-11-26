@@ -2,7 +2,7 @@
 <html lang="de">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, viewport-fit=cover">
   <meta name="author" content="Hupsclick">
   <meta name="publisher" content="Hupsclick">
   <meta name="description" content="Hupsi Adventskalender – 24 Überraschungen für Kinder und Erwachsene">
@@ -79,20 +79,31 @@
     --festive-glow: 0 0 0 10px rgba(255,123,171,0.22);
     --door-shadow: 0 3px 12px rgba(0,0,0,0.35);
   }
-  * { box-sizing: border-box; margin: 0; padding: 0; }
-  html, body { height: 100%; }
-  body {
-    min-height: 100vh;
-    min-height: 100dvh;
-    font-family: var(--font);
-    color: var(--text);
-    background: var(--bg);
-    background-attachment: fixed;
-    display: flex;
-    flex-direction: column;
-    overflow-x: hidden;
-    transition: background 0.35s ease, color 0.35s ease;
-  }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html {
+  height: 100%;
+  width: 100%;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+body {
+  height: 100%;
+  width: 100%;
+  max-width: 100%;
+  min-height: 100vh;
+  min-height: 100dvh;
+  font-family: var(--font);
+  color: var(--text);
+  background: var(--bg);
+  background-attachment: fixed;
+  display: flex;
+  flex-direction: column;
+  overflow-x: hidden;
+  transition: background 0.35s ease, color 0.35s ease;
+}
+
   /* ===== Header ===== */
   header {
     display: flex;
